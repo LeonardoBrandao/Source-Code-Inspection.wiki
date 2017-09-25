@@ -3,7 +3,7 @@ Classe TicketMachine.
 Em seu construtor recebe o valor cobrado pelo ticket.
 Atributo ```java protected int saldo``` guarda o saldo total inserido pelo usuário.
 
-Método inserir
+###inserir(int quantia)
 ```java
 public void inserir(int quantia) {
         try {
@@ -35,7 +35,7 @@ public void inserir(int quantia) {
 ```
 Checa se o papel moeda inserido é valido. Se sim, é adicionado o valor do papel moeda ao saldo disponível para o usuário. Caso o papel moeda não for aceito, ele será devolvido.
 
-
+###getSaldo()
 ```java
 public int getSaldo() {
         return saldo;
@@ -45,6 +45,8 @@ Retorna o valor atual do saldo.
 
 
 ```java
+
+###getTroco()
 public void getTroco() {
         if(this.saldo > 0) {
             System.out.println("Troco devolvido, retire seus R$" + this.saldo + " na máquina.");
@@ -56,7 +58,7 @@ public void getTroco() {
 ```
 Devolve o saldo disponivel para o usuário se houver saldo para troco e zera o saldo.
 
-
+###imprimir()
 ```java
 public String imprimir() throws SaldoInsuficienteException{
         try {
